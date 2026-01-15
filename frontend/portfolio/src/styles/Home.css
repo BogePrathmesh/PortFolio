@@ -1,0 +1,276 @@
+/* ---------- HOME SECTION ---------- */
+.home-main {
+  padding-top: 5rem;
+  display: flex;
+  overflow: visible;
+  width: 100%;
+}
+
+/* LEFT PART MUST NOT SHRINK */
+.left-part {
+  overflow: visible;
+  flex-shrink: 0;
+  width: auto;
+  margin-left: 3rem;
+}
+
+
+/* ---------- INTRO LINE ---------- */
+.intro-line {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  width: max-content;
+  padding-right: 20px;
+}
+
+.intro-line p,
+.intro-line h3 {
+  margin: 0;
+}
+
+/* Hello text */
+.intro-line p {
+  font-size: 2.5rem;
+  font-weight: 400;
+}
+
+.developer-line {
+  display: flex;
+  align-items: center;
+  overflow: visible;
+  gap: 15px;
+  margin-top: 10px;
+  /* Space between name and line */
+}
+
+/* The actual horizontal line */
+.line {
+  height: 1.6px;
+  width: 150px;
+  /* Adjust length of the line as needed */
+  background-color: black;
+}
+
+/* The "Full Stack Developer" text */
+.role-text {
+  font-size: 1.2rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* The Star Image */
+.star-icon {
+  height: 3rem;
+  width: auto;
+  margin: 0;
+  padding: 0;
+}
+
+/* Descrption-width */
+
+.about-desc {
+  width: 55%;
+  height: auto;
+  margin-top: 50px;
+  font-size: large;
+}
+
+.hero-points {
+  margin-top: 1.5rem;
+}
+
+.hero-points ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  margin-top: 3rem;
+}
+
+.hero-points li {
+  position: relative;
+  padding-left: 24px;
+  margin-bottom: 10px;
+  font-size: 1rem;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.hero-points li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 0.85rem;
+  color: #000;
+}
+
+/* Name text */
+.home-name {
+  font-size: 3.5rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.hero-actions button {
+  margin-top: 3rem;
+}
+
+.right-part {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 4rem;
+  /* pushes image slightly left */
+}
+
+.image-wrapper {
+  position: relative;
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  overflow: hidden;
+  transform: translate(-350px,-25px);
+  /* move left */
+  border: 2px solid rgba(0, 0, 0, 0.35);
+
+
+  background: #fff;
+  box-shadow:
+    0 25px 60px rgba(0, 0, 0, 0.18),
+    inset 0 0 0 6px rgba(0, 0, 0, 0.03);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.DeskImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.orbit {
+  position: absolute;
+  border-radius: 50%;
+  background: #000;
+  opacity: 0.08;
+}
+
+/* small top-right dot */
+.orbit-1 {
+  width: 14px;
+  height: 14px;
+  top: -10px;
+  right: 40px;
+}
+
+/* medium left dot */
+.orbit-2 {
+  width: 22px;
+  height: 22px;
+  left: -12px;
+  top: 120px;
+}
+
+/* tiny bottom dot */
+.orbit-3 {
+  width: 10px;
+  height: 10px;
+  bottom: 20px;
+  right: -6px;
+}
+
+
+.image-wrapper:hover {
+  transform: translate(-355px,-20px);
+  box-shadow: 0 35px 70px rgba(0, 0, 0, 0.22);
+}
+
+/* =========================
+   RESPONSIVE — HOME SECTION
+   ========================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .home-main {
+    flex-direction: column;
+    align-items: center;
+    padding-top: 4rem;
+  }
+
+  .left-part {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .about-desc {
+    width: 80%;
+    margin: 40px auto 0;
+  }
+
+  .developer-line {
+    justify-content: center;
+  }
+
+  .line {
+    width: 100px;
+  }
+
+  .right-part {
+    margin-right: 0;
+    margin-top: 3rem;
+  }
+
+  .image-wrapper {
+    transform: none;
+  }
+
+  .image-wrapper:hover {
+    transform: none;
+  }
+}
+
+/* Phones */
+@media (max-width: 640px) {
+  .intro-line p {
+    font-size: 1.8rem;
+  }
+
+  .home-name {
+    font-size: 2.4rem;
+    white-space: normal;
+  }
+
+  .role-text {
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+  }
+
+  .about-desc {
+    width: 95%;
+    font-size: 0.95rem;
+  }
+
+  .hero-points ul {
+    margin-top: 2rem;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .hero-actions button {
+    margin-top: 0;
+    width: 90%;
+    max-width: 280px;
+  }
+
+  .image-wrapper {
+    width: 280px;
+    height: 280px;
+  }
+}

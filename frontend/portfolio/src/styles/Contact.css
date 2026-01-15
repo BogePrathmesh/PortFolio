@@ -1,0 +1,47 @@
+.contact-section {
+  background: #dedede;
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.contact-section h2 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.contact-section p {
+  color: #444;
+  margin-bottom: 40px;
+}
+
+.contact-form {
+  max-width: 520px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px 16px;
+  font-size: 1rem;
+  border-radius: 14px;
+  border: 1px solid #bbb;
+  outline: none;
+}
+
+.contact-form button {
+  padding: 14px;
+  background: black;
+  color: white;
+  font-size: 1.05rem;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.form-status {
+  margin-top: 18px;
+  font-weight: 500;
+}

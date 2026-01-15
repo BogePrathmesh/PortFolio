@@ -1,0 +1,131 @@
+/* =========================
+   EDUCATION SECTION
+   ========================= */
+
+.education-section {
+  padding: 70px 20px;
+  color: #222;
+}
+
+.education-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 60px;
+}
+
+.education-header h2 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.education-header p {
+  color: #444;
+}
+
+/* =========================
+   TIMELINE STRUCTURE
+   ========================= */
+
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding-left: 40px;
+}
+
+/* Vertical line */
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 18px;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    #7c3aed,
+    rgba(124, 58, 237, 0.3)
+  );
+  border-radius: 2px;
+}
+
+/* =========================
+   TIMELINE ITEM
+   ========================= */
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 50px;
+  display: flex;
+  align-items: flex-start;
+}
+
+/* Dot on the line */
+.timeline-dot {
+  position: absolute;
+  left: 8px;
+  top: 18px;
+  width: 18px;
+  height: 18px;
+  background: #7c3aed;
+  border-radius: 50%;
+  box-shadow: 0 0 0 6px rgba(124, 58, 237, 0.2);
+}
+
+/* =========================
+   EDUCATION CARD
+   ========================= */
+
+.education-card {
+  border-radius: 18px;
+  padding: 30px;
+  margin-left: 40px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+}
+
+.education-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+.degree {
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.duration,
+.grade {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.description {
+  margin-top: 14px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* =========================
+   MOBILE VIEW
+   ========================= */
+
+@media (max-width: 768px) {
+  .timeline {
+    padding-left: 25px;
+  }
+
+  .education-card {
+    margin-left: 30px;
+    padding: 24px;
+  }
+
+  .education-header h2 {
+    font-size: 2.2rem;
+  }
+}

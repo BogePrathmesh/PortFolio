@@ -1,0 +1,110 @@
+/* =========================
+   FOOTER BASE
+   ========================= */
+.footer {
+  background-color: #000;
+  color: #fff;
+  width: 100%;
+  text-align: center;
+
+  /* spacing */
+  padding: 80px 20px 40px;
+
+  /* rounded top for premium look */
+  border-top-left-radius: 28px;
+  border-top-right-radius: 28px;
+}
+
+/* keep footer isolated */
+.footer * {
+  background: transparent !important;
+  color: #fff !important;
+  box-sizing: border-box;
+}
+
+/* =========================
+   FOOTER NAME
+   ========================= */
+.footer-name {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 18px;
+  letter-spacing: 0.5px;
+}
+
+/* =========================
+   FOOTER LINKS
+   ========================= */
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  margin-bottom: 28px;
+}
+
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  opacity: 0.9;
+  transition: opacity 0.2s ease;
+}
+
+.footer-links a:hover {
+  opacity: 1;
+}
+
+/* =========================
+   FOOTER ICONS
+   ========================= */
+.footer-icons {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  margin-bottom: 30px;
+}
+
+.footer-icons a {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 1.15rem;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.footer-icons a:hover {
+  transform: translateY(-4px);
+  opacity: 0.85;
+}
+
+/* =========================
+   COPYRIGHT
+   ========================= */
+.footer-copy {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  margin-top: 10px;
+}
+
+/* =========================
+   MOBILE
+   ========================= */
+@media (max-width: 768px) {
+  .footer {
+    padding: 60px 16px 30px;
+  }
+
+  .footer-name {
+    font-size: 1.5rem;
+  }
+
+  .footer-links {
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+}
